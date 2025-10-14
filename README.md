@@ -1,9 +1,9 @@
 # ZkMicroPay
 ZkMicroPay — Instant Global Payments for the Internet Economy, a micropayment protocol built on Starknet that enables global, sub-cent transactions with Ethereum-grade security and ZK scalability. It empowers creators, developers, and platforms to accept, stream, and automate payments for any digital interaction — whether it’s a second of video watched, an API call made, or a line of AI output generated.
 
+https://vimeo.com/1127058123
 
-
-
+https://poe.com/ZkMicroPay
 
 💡 Problem
 Existing payment rails (Stripe, PayPal, even L2s) are too expensive for the “micro” internet economy — tipping, in-game actions, machine-to-machine payments, and AI agent transactions.
